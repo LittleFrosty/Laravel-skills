@@ -2,22 +2,15 @@
 
 This repository contains the `make-feature` skill for scaffolding a feature in an existing Laravel project. The skill reads its bundled templates and creates files under that project's `app/Features/` directory.
 
-## Install the skill
+## Install only `make-feature`
 
-Clone this repository and copy the **skill folder** into your local Codex skills directory:
+Send this prompt to Codex:
 
-```bash
-git clone git@github.com:LittleFrosty/Laravel-skills.git
-cd Laravel-skills
-mkdir -p ~/.codex/skills
-cp -R make-feature ~/.codex/skills/
+```text
+Use $skill-installer to install only the make-feature skill from https://github.com/LittleFrosty/Laravel-skills/tree/main/make-feature.
 ```
 
-Restart Codex after installing the skill. Open the **Laravel application** as your working project before invoking it; running the skill from this repository would put generated files in the wrong project.
-
-```bash
-cd /path/to/your-laravel-app
-```
+The skill will be available on your next turn. Open the **Laravel application** as your working project before invoking it; running the skill from this repository would put generated files in the wrong project.
 
 ## Invoke `make-feature`
 
