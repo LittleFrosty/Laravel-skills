@@ -1,0 +1,11 @@
+<?php
+
+namespace App\Features\{{ feature }}\Admin\Actions;
+
+class {{ operation }}{{ feature }}Action
+{
+    public function handle(): mixed
+    {
+        throw new \LogicException('Implement this action before use.');
+    }
+}

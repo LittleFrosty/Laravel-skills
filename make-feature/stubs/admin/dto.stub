@@ -1,0 +1,15 @@
+<?php
+
+namespace App\Features\{{ feature }}\Admin\DTOs;
+
+class {{ operation }}{{ feature }}DTO
+{
+    public function __construct(public array $data)
+    {
+    }
+
+    public static function fromArray(array $validated): self
+    {
+        return new self($validated);
+    }
+}

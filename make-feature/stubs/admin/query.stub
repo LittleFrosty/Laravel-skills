@@ -1,0 +1,13 @@
+<?php
+
+namespace App\Features\{{ feature }}\Admin\Queries;
+
+use App\Features\{{ feature }}\Admin\DTOs\{{ operation }}{{ feature }}DTO;
+
+class {{ operation }}{{ feature }}Query
+{
+    public function handle({{ operation }}{{ feature }}DTO $dto): mixed
+    {
+        throw new \LogicException('Implement this query before use.');
+    }
+}

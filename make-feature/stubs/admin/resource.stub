@@ -1,0 +1,14 @@
+<?php
+
+namespace App\Features\{{ feature }}\Admin\Resources;
+
+use Illuminate\Http\Request;
+use Illuminate\Http\Resources\Json\JsonResource;
+
+class {{ operation }}{{ feature }}Resource extends JsonResource
+{
+    public function toArray(Request $request): array
+    {
+        throw new \LogicException('Define resource fields before use.');
+    }
+}
